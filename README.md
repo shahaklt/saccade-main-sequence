@@ -1,5 +1,9 @@
 # Saccade Main Sequence
 
+![Demo](assets/demo.gif)
+
+*Illustrative animation rendered with Remotion (simulated data, not real webcam footage). The live demo plots your own eyes.*
+
 Your eyes do not glide. They jump. Each jump is a saccade, and saccades follow a rule:
 the longer the jump, the faster it peaks, and that speed levels off once jumps get large.
 That rule is the main sequence, and it shows up in every healthy eye.
